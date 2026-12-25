@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
 title: "Benchmarking multiphoton interference: an illustration of arXiv:2601.10289"
+license: MIT
 type: software
 authors:
   - family-names: Sanz
