@@ -203,3 +203,7 @@ If this is useful for your work, please cite the paper:
 - E. Annoni and S. C. Wein, *Incoherent behavior of partially distinguishable photons*, [arXiv:2502.05047](https://arxiv.org/abs/2502.05047) (2025).
 - N. Heurtel et al., *Perceval: a software platform for discrete variable photonic quantum computing*, [Quantum 7, 931](https://doi.org/10.22331/q-2023-02-21-931) (2023).
 - N. Maring et al., *A versatile single-photon-based quantum computing platform*, [Nature Photonics](https://doi.org/10.1038/s41566-024-01403-4) (2024), about the processor of the experiment.
+
+## Licence
+
+Code, notebook and figures: MIT, see [`LICENSE`](LICENSE). The paper in `paper/` is not covered: its authors keep the copyright, and arXiv distributes it under its own licence.
