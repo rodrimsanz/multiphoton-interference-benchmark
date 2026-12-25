@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Benchmarking multiphoton interference: an illustration of arXiv:2601.10289"
+type: software
+authors:
+  - family-names: Sanz
+    given-names: Rodrigo M.
+version: 1.0.0
+date-released: 2026-12-25
+keywords: [multiphoton interference, photon indistinguishability, linear optics, quantum Fourier transform]
+preferred-citation:
+  type: article
+  title: "Exponential improvement in benchmarking multiphoton interference"
+  authors:
+    - family-names: Sanz
+      given-names: Rodrigo M.
+    - family-names: Annoni
+      given-names: Emilio
+    - family-names: Wein
+      given-names: Stephen C.
+    - family-names: Almudever
+      given-names: Carmen G.
+    - family-names: Mansfield
+      given-names: Shane
+    - family-names: Derbyshire
+      given-names: Ellen
+    - family-names: Mezher
+      given-names: Rawad
+  year: 2026
+  journal: "arXiv preprint arXiv:2601.10289"
+  identifiers:
+    - type: other
+      value: "arXiv:2601.10289"
+      description: "arXiv preprint, version 1"
+  url: "https://arxiv.org/abs/2601.10289v1"

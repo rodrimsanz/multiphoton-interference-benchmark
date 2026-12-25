@@ -1,0 +1,2 @@
+pytest>=8
+perceval-quandela>=1.3
