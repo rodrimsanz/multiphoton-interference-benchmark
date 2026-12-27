@@ -144,10 +144,8 @@ With three photons the Fourier measurement took about 32 minutes and the cyclic 
 
 ## Limits
 
-- **The input is assumed to be a mixture of partition states.** The paper explains that random permutations of the inputs can bring a general state to this form. The code does not simulate this step.
+- **The input is assumed to be a mixture of partition states.** The paper explains that random permutations (similar to Pauli twirling) of the inputs can bring a general state to this form.
 - **The photons are counted perfectly and none is lost.** The Fourier method needs detectors that count photons. The experiment used extra beam splitters and detectors that only see if there is light, and corrected the data. This is not simulated.
-- **The theorems are checked for up to 7 photons.** The simulated experiments of the figures and the table draw $Q$ from the probabilities of Theorem III.1, for any number of photons, and the cyclic outputs from Eq. C5 of the paper, which the tests check for up to 4 photons.
-- **The simulated numbers of runs depend on the example state.** It has $c_1=0.8$, and `protocol.example_state` shares the rest equally between one state for each other period and one state with a single different photon.
 
 ## Run it
 
